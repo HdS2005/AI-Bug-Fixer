@@ -12,7 +12,11 @@ import time
 from collections import defaultdict, deque
 from pathlib import Path
 
-from dotenv import load_dotenv
+try:
+    from dotenv import load_dotenv
+except ImportError:  # optional: hosted envs set variables directly
+    def load_dotenv(*_a, **_k):
+        return False
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel, Field
@@ -81,7 +85,7 @@ def config():
     return {
         "execution": execution_allowed(),
         "provider": os.getenv("LLM_PROVIDER", "gemini"),
-        "model": os.getenv("GEMINI_MODEL", "gemini-2.5-flash") if os.getenv("LLM_PROVIDER", "gemini") == "gemini" else os.getenv("LLM_MODEL", ""),
+        "model": os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite") if os.getenv("LLM_PROVIDER", "gemini") == "gemini" else os.getenv("LLM_MODEL", ""),
     }
 
 

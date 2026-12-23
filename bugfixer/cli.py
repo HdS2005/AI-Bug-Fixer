@@ -5,7 +5,11 @@ import os
 import sys
 from pathlib import Path
 
-from dotenv import load_dotenv
+try:
+    from dotenv import load_dotenv
+except ImportError:  # optional: hosted envs set variables directly
+    def load_dotenv(*_a, **_k):
+        return False
 
 from .fixer import fix_code
 from .llm import LLMError, make_llm
