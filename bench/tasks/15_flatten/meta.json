@@ -1,0 +1,5 @@
+{
+  "name": "flatten",
+  "category": "recursion",
+  "bug": "Only flattens one level deep."
+}

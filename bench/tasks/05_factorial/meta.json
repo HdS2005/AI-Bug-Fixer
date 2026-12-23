@@ -1,0 +1,5 @@
+{
+  "name": "factorial",
+  "category": "base-case",
+  "bug": "factorial(0) returns 0."
+}

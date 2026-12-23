@@ -1,0 +1,5 @@
+{
+  "name": "append_item",
+  "category": "mutable-default",
+  "bug": "Default list is shared between calls."
+}

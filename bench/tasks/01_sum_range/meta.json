@@ -1,0 +1,5 @@
+{
+  "name": "sum_range",
+  "category": "off-by-one",
+  "bug": "Inclusive range sum stops one short."
+}

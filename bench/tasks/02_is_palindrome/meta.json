@@ -1,0 +1,5 @@
+{
+  "name": "is_palindrome",
+  "category": "string-handling",
+  "bug": "Ignores neither case nor punctuation."
+}

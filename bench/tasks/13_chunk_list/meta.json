@@ -1,0 +1,5 @@
+{
+  "name": "chunk_list",
+  "category": "dropped-tail",
+  "bug": "The final partial chunk is lost."
+}

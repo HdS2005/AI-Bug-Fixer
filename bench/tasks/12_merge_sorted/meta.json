@@ -1,0 +1,5 @@
+{
+  "name": "merge_sorted",
+  "category": "dropped-tail",
+  "bug": "Forgets the leftovers once one list runs out."
+}

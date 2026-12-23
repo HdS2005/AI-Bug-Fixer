@@ -1,0 +1,5 @@
+{
+  "name": "remove_evens",
+  "category": "mutation-while-iterating",
+  "bug": "Removes items from the list it is looping over."
+}

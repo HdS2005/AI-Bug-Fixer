@@ -1,0 +1,5 @@
+{
+  "name": "is_leap_year",
+  "category": "boolean-logic",
+  "bug": "Century years divisible by 400 are wrongly rejected."
+}

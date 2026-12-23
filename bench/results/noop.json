@@ -1,0 +1,233 @@
+{
+  "model": "noop",
+  "date": "2026-12-22",
+  "summary": {
+    "tasks": 20,
+    "fixed": 0,
+    "fix_rate": 0.0,
+    "first_try": 0,
+    "first_try_rate": 0.0,
+    "avg_attempts_when_fixed": null,
+    "max_attempts": 3,
+    "by_category": {
+      "base-case": "0/1",
+      "boolean-logic": "0/1",
+      "comparison": "0/1",
+      "condition-order": "0/1",
+      "dropped-tail": "0/2",
+      "duplicates": "0/1",
+      "integer-division": "0/1",
+      "loop-condition": "0/1",
+      "mutable-default": "0/1",
+      "mutation-while-iterating": "0/1",
+      "off-by-one": "0/2",
+      "ordering": "0/1",
+      "performance": "0/1",
+      "recursion": "0/1",
+      "shared-state": "0/1",
+      "string-handling": "0/3"
+    }
+  },
+  "rows": [
+    {
+      "id": "01_sum_range",
+      "name": "sum_range",
+      "category": "off-by-one",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.4,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "02_is_palindrome",
+      "name": "is_palindrome",
+      "category": "string-handling",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.3,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "03_moving_average",
+      "name": "moving_average",
+      "category": "off-by-one",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.4,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "04_append_item",
+      "name": "append_item",
+      "category": "mutable-default",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.4,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "05_factorial",
+      "name": "factorial",
+      "category": "base-case",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.4,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "06_average",
+      "name": "average",
+      "category": "integer-division",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.5,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "07_word_count",
+      "name": "word_count",
+      "category": "string-handling",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.6,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "08_remove_evens",
+      "name": "remove_evens",
+      "category": "mutation-while-iterating",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.5,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "09_binary_search",
+      "name": "binary_search",
+      "category": "loop-condition",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.3,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "10_fizzbuzz",
+      "name": "fizzbuzz",
+      "category": "condition-order",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.1,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "11_second_largest",
+      "name": "second_largest",
+      "category": "duplicates",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.2,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "12_merge_sorted",
+      "name": "merge_sorted",
+      "category": "dropped-tail",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.4,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "13_chunk_list",
+      "name": "chunk_list",
+      "category": "dropped-tail",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.4,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "14_dedupe",
+      "name": "dedupe",
+      "category": "ordering",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.3,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "15_flatten",
+      "name": "flatten",
+      "category": "recursion",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.3,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "16_is_leap_year",
+      "name": "is_leap_year",
+      "category": "boolean-logic",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.2,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "17_title_case",
+      "name": "title_case",
+      "category": "string-handling",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.3,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "18_bank_account",
+      "name": "bank_account",
+      "category": "comparison",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.3,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "19_stack_shared_state",
+      "name": "stack_shared_state",
+      "category": "shared-state",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 1.4,
+      "message": "No fix passed the tests after 3 attempts."
+    },
+    {
+      "id": "20_fib_slow",
+      "name": "fib_slow",
+      "category": "performance",
+      "status": "unfixed",
+      "fixed": false,
+      "attempts_used": 3,
+      "seconds": 20.0,
+      "message": "No fix passed the tests after 3 attempts."
+    }
+  ]
+}

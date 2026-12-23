@@ -1,0 +1,5 @@
+{
+  "name": "word_count",
+  "category": "string-handling",
+  "bug": "Case-sensitive and counts empty tokens."
+}

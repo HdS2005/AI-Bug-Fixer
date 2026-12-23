@@ -1,0 +1,5 @@
+{
+  "name": "fizzbuzz",
+  "category": "condition-order",
+  "bug": "Multiples of 15 hit the 3 branch first."
+}

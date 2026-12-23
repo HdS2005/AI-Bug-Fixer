@@ -1,0 +1,5 @@
+{
+  "name": "moving_average",
+  "category": "off-by-one",
+  "bug": "Drops the last window."
+}

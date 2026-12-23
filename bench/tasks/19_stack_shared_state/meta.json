@@ -1,0 +1,5 @@
+{
+  "name": "stack_shared_state",
+  "category": "shared-state",
+  "bug": "All Stack instances share one class-level list."
+}

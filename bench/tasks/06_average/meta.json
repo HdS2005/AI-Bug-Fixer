@@ -1,0 +1,5 @@
+{
+  "name": "average",
+  "category": "integer-division",
+  "bug": "Floor division truncates the mean."
+}

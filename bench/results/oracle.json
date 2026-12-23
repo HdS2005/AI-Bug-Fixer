@@ -1,0 +1,233 @@
+{
+  "model": "oracle",
+  "date": "2026-12-22",
+  "summary": {
+    "tasks": 20,
+    "fixed": 20,
+    "fix_rate": 100.0,
+    "first_try": 20,
+    "first_try_rate": 100.0,
+    "avg_attempts_when_fixed": 1.0,
+    "max_attempts": 3,
+    "by_category": {
+      "base-case": "1/1",
+      "boolean-logic": "1/1",
+      "comparison": "1/1",
+      "condition-order": "1/1",
+      "dropped-tail": "2/2",
+      "duplicates": "1/1",
+      "integer-division": "1/1",
+      "loop-condition": "1/1",
+      "mutable-default": "1/1",
+      "mutation-while-iterating": "1/1",
+      "off-by-one": "2/2",
+      "ordering": "1/1",
+      "performance": "1/1",
+      "recursion": "1/1",
+      "shared-state": "1/1",
+      "string-handling": "3/3"
+    }
+  },
+  "rows": [
+    {
+      "id": "01_sum_range",
+      "name": "sum_range",
+      "category": "off-by-one",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.8,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "02_is_palindrome",
+      "name": "is_palindrome",
+      "category": "string-handling",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "03_moving_average",
+      "name": "moving_average",
+      "category": "off-by-one",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.8,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "04_append_item",
+      "name": "append_item",
+      "category": "mutable-default",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.8,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "05_factorial",
+      "name": "factorial",
+      "category": "base-case",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.8,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "06_average",
+      "name": "average",
+      "category": "integer-division",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "07_word_count",
+      "name": "word_count",
+      "category": "string-handling",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.8,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "08_remove_evens",
+      "name": "remove_evens",
+      "category": "mutation-while-iterating",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "09_binary_search",
+      "name": "binary_search",
+      "category": "loop-condition",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "10_fizzbuzz",
+      "name": "fizzbuzz",
+      "category": "condition-order",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "11_second_largest",
+      "name": "second_largest",
+      "category": "duplicates",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "12_merge_sorted",
+      "name": "merge_sorted",
+      "category": "dropped-tail",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "13_chunk_list",
+      "name": "chunk_list",
+      "category": "dropped-tail",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.8,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "14_dedupe",
+      "name": "dedupe",
+      "category": "ordering",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.6,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "15_flatten",
+      "name": "flatten",
+      "category": "recursion",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "16_is_leap_year",
+      "name": "is_leap_year",
+      "category": "boolean-logic",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.8,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "17_title_case",
+      "name": "title_case",
+      "category": "string-handling",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "18_bank_account",
+      "name": "bank_account",
+      "category": "comparison",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "19_stack_shared_state",
+      "name": "stack_shared_state",
+      "category": "shared-state",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 0.7,
+      "message": "Fixed on attempt 1. All tests pass."
+    },
+    {
+      "id": "20_fib_slow",
+      "name": "fib_slow",
+      "category": "performance",
+      "status": "fixed",
+      "fixed": true,
+      "attempts_used": 1,
+      "seconds": 5.3,
+      "message": "Fixed on attempt 1. All tests pass."
+    }
+  ]
+}

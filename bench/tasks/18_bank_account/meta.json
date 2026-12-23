@@ -1,0 +1,5 @@
+{
+  "name": "bank_account",
+  "category": "comparison",
+  "bug": "Withdrawing the exact balance is rejected."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "dedupe",
+  "category": "ordering",
+  "bug": "Uses a set, so the original order is lost."
+}

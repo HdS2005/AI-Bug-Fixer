@@ -1,0 +1,5 @@
+{
+  "name": "binary_search",
+  "category": "loop-condition",
+  "bug": "Misses the last remaining candidate."
+}

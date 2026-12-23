@@ -1,0 +1,5 @@
+{
+  "name": "title_case",
+  "category": "string-handling",
+  "bug": "Only the first word is capitalised."
+}

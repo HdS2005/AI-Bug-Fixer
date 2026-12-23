@@ -1,0 +1,5 @@
+{
+  "name": "fib_slow",
+  "category": "performance",
+  "bug": "Exponential recursion times out on larger n."
+}
